@@ -1,3 +1,3 @@
-# Articles
+# 30_Wiki/Articles — Deep-Dive Topics / 深度专题
 
-这里放长篇专题文章、深度主题和复用价值高的总结。
+Cross-project research syntheses and long-form knowledge articles. Always cite originals under `## 来源` (or `## Sources`).

@@ -1,17 +1,5 @@
-# 10_Journal
+# 10_Journal (Optional)
 
-这里承载按时间推进的规划与回顾。
+Optional folder for weekly or daily notes.
 
-这里默认使用周文件，而不是按天拆分主文件。原因是：
-
-- 很多任务会连续推进一周，不适合按天切碎
-- 周文件更适合承接未完成项、扫描活跃项目、记录阶段进展
-- 日常记录仍然可以写进周文件，不需要额外维护一套主日记系统
-
-每周更新时，这里也会顺手带动 `00_Inbox`、`40_Sources`、`20_Projects`、`30_Wiki` 的整理。
-
-结构如下：
-
-- 当前周文件放在根目录
-- 已归档周文件放在 `01_WEEK/`
-- 年度索引放在 `00_YEAR/`
+NoteFlowOS works fine without a journal — leave this folder empty if you track progress directly inside `20_Projects/`.

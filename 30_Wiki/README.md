@@ -1,10 +1,8 @@
 # 30_Wiki
 
-这里放可复用知识。
+Long-term knowledge worth keeping across multiple projects.
 
-默认包含两层：
+- `Articles/`: multi-source deep dives (include a `## Sources` / `## 来源` section).
+- `Concepts/`: short atomic definitions and methods.
 
-- `Articles/`：长篇主题文章
-- `Concepts/`：原子概念与方法论
-
-当一个结论跨项目复用时，应优先沉淀到这里。
+Only put something here if it makes sense on its own and will likely still matter six months from now.

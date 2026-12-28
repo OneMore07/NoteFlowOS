@@ -1,9 +1,7 @@
 # 20_Projects
 
-这里放你自己的交付物、项目推进记录和分析结果。
+Active work tied to a concrete goal.
 
-原则：
-
-- 放你的产出
-- 不放外部原始材料
-- 与 `30_Wiki` 的区别在于：这里更贴近具体项目和交付
+- Give each project its own folder and one main note.
+- Put scripts, datasets, or rough working files inside `20_Projects/<project>/files/` (skipped by note checks).
+- When a project ends, set `status: done` or `archived` and update `00_Index.md` instead of moving files around.

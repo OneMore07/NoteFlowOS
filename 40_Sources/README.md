@@ -1,16 +1,6 @@
 # 40_Sources
 
-这里放外部原始材料，以及已经整理过但仍然属于外部输入的信息。
+External material kept as-is: converted PDFs/Docs, web clippings, transcripts, and reference articles.
 
-适合放入：
-
-- 转换后的 PDF / DOCX / PPTX / XLSX Markdown
-- Newsletter 摘要
-- AI 资讯整理结果
-- 产品发布汇总
-- 引用资料
-- 研究原料
-
-这些内容仍然放在 `40_Sources`，因为它们本质上还是外部信号，不是最终知识结论。
-
-原则：只增不改，尽量保留原貌。
+- Organize by topic folder (`40_Sources/<topic>/`).
+- **Append-only**: do not edit existing sources; cite them from `20_Projects/` or `30_Wiki/`.

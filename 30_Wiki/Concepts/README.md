@@ -1,3 +1,3 @@
-# Concepts
+# 30_Wiki/Concepts — Atomic Concepts / 原子概念
 
-这里放原子概念、定义、方法论和简短指南。
+One concept per file. Keep definitions concise and link at least one related concept.
